@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: github-actions-for-ci
+  description: >
+    GitHub Actions CI workflow practice.
+  annotations:
+    github.com/project-slug: linuxlsr/github-actions-for-ci
+  tags:
+    - github-actions
+    - ci
+spec:
+  type: other
+  lifecycle: experimental
+  owner: user:linuxlsr
